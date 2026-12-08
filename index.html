@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Microsoft Application</title>
+</head>
+<body>
+    <center>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" width="150" height="100">
+        <h1>Microsoft Company</h1>
+        <h2>Job Application Form</h2>
+        <p>Fill the details below</p>
+    </center>
+
+    <form>
+        <h3>Personal Details</h3>
+
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter email">
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="tel" name="phone" placeholder="Enter phone number">
+        <br><br>
+
+        <label>Skills:</label>
+        <input type="checkbox" name="skills" value="Python"> Python
+        <input type="checkbox" name="skills" value="Java"> Java
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <br><br>
+
+        <h3>Job Details</h3>
+
+        <label>Job Role:</label>
+        <select name="job">
+            <option>Select Job</option>
+            <option>Web Developer</option>
+            <option>Software Developer</option>
+            <option>AI Engineer</option>
+        </select>
+        <br><br>
+
+        <label>Work Type:</label>
+        <input type="radio" name="work" value="Office"> Office
+        <input type="radio" name="work" value="Remote"> Remote
+        <br><br>
+
+        <input type="submit" value="Apply Now">
+        <input type="reset" value="Reset">
+
+    </form>
+</body>
+</html>
